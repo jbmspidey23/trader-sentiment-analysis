@@ -1,6 +1,6 @@
-# Data Science Intern Project
+# Data Science Project
 
-This is my code for the Primetrade.ai internship assignment.
+This is my code 
 
 ## How to use
 Just run the `analysis.py` script. It needs `pandas` and `matplotlib`.
